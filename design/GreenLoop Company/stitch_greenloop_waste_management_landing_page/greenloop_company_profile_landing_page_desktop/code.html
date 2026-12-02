@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLoop - Solusi Pengelolaan Sampah & Daur Ulang Berkelanjutan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            forest: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              300: '#86efac',
+              400: '#4ade80',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#2d6a4f',
+              800: '#1b4332',
+              900: '#081c15',
+              950: '#040d0a',
+            },
+            emeraldAccent: '#40916c',
+            mintLight: '#e8f5e9',
+            surfaceAlt: '#f8faf9',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      color: #1f2937;
+      background-color: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 antialiased selection:bg-forest-100 selection:text-forest-900">
+
+  <!-- 1. NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-200">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo Left -->
+      <a href="#hero" class="flex items-center gap-2 group focus:outline-none focus:ring-2 focus:ring-forest-700 rounded-lg p-1">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrw3Gee_xGeUVxg3siq2Z5OTbOIDUxqri0AUFDTbZLaHxTuc_O69j8gcsQBhjRjz6hGxv0Dvnc8WuBbKc7dVBXKYXaGQ6wCdYFzw6heSDheAkIjllTvyeNtsZ_MQahNSqDr_X3bXz6xS4fPIs25YXckUte_CMP3zXsZUTJ8YN7NdKAj3skFl3Cdx3thKE7mmKHqdezKzF5Ju6Z3EHJQO1BscEugpl9e6Fk1ZKCnVzG" alt="GreenLoop Logo" class="h-10 w-auto object-contain transition-transform group-hover:scale-105" />
+      </a>
+
+      <!-- Navigation Links & Action Right -->
+      <nav class="hidden md:flex items-center space-x-8">
+        <a href="#hero" class="text-sm font-semibold text-forest-800 hover:text-emeraldAccent transition-colors">Home</a>
+        <a href="#about" class="text-sm font-medium text-gray-600 hover:text-forest-800 transition-colors">About</a>
+        <a href="#services" class="text-sm font-medium text-gray-600 hover:text-forest-800 transition-colors">Services</a>
+        <a href="#news" class="text-sm font-medium text-gray-600 hover:text-forest-800 transition-colors">News</a>
+        <a href="#contact" class="text-sm font-medium text-gray-600 hover:text-forest-800 transition-colors">Contact</a>
+        <a href="#contact" class="ml-4 inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-forest-800 hover:bg-forest-700 active:bg-forest-900 rounded-full shadow-sm hover:shadow transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-forest-800">
+          Login
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Icon (Placeholder for Desktop view) -->
+      <div class="md:hidden flex items-center">
+        <a href="#contact" class="px-4 py-2 text-xs font-semibold text-white bg-forest-800 rounded-full">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section id="hero" class="relative pt-12 pb-20 lg:pt-16 lg:pb-28 overflow-hidden bg-gradient-to-b from-surfaceAlt via-white to-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Text Content -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-forest-50 border border-forest-200/60 text-forest-800 text-xs font-semibold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-emeraldAccent animate-pulse"></span>
+              Inovasi Sirkular Indonesia
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-forest-950 tracking-tight leading-[1.12]">
+              Ubah Limbah Jadi Nilai Nyata untuk Masa Depan Bumi
+            </h1>
+
+            <p class="text-lg sm:text-xl text-gray-600 leading-relaxed max-w-xl">
+              GreenLoop menghadirkan ekosistem manajemen sampah cerdas, terintegrasi, dan 100% bertanggung jawab bagi korporasi, kawasan industri, serta komunitas perkotaan.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#contact" class="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-white bg-forest-800 hover:bg-forest-700 active:bg-forest-900 rounded-xl shadow-md hover:shadow-lg transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-forest-800">
+                Mulai Konsultasi Gratis
+                <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </a>
+              <a href="#services" class="inline-flex items-center justify-center px-7 py-3.5 text-base font-semibold text-forest-800 bg-forest-50 hover:bg-forest-100 border border-forest-200/80 rounded-xl transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-forest-700">
+                Lihat Layanan Kami
+              </a>
+            </div>
+
+            <!-- Trust Badge mini metrics -->
+            <div class="pt-6 border-t border-gray-200/80 grid grid-cols-3 gap-6">
+              <div>
+                <p class="text-2xl font-black text-forest-800">120K+</p>
+                <p class="text-xs text-gray-500 font-medium mt-0.5">Ton Sampah Terdiversi</p>
+              </div>
+              <div>
+                <p class="text-2xl font-black text-forest-800">94.8%</p>
+                <p class="text-xs text-gray-500 font-medium mt-0.5">Tingkat Daur Ulang</p>
+              </div>
+              <div>
+                <p class="text-2xl font-black text-forest-800">250+</p>
+                <p class="text-xs text-gray-500 font-medium mt-0.5">Mitra Korporasi & Kota</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image Large -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-gray-100">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDofC9EmqwOsTWbgGm78pVphrXI60g6aLBb1ju8igHHgQExk9FV8gGtpyBuXfdlFqPN1qPvtiy5k35PbZaI3tOScgDq13CB2gNljGOw3O1vJgqpyN-0UlCuQiNqmGO0fkbksA7dJh9rYBHO3VLEWTKYp9MtsiVdeTLxgp1FwUCxTkf3lEo0xJco8rvsADjlKujMrhA0rQ5VOKHOD3vujiNoSO3OvjaTvcUwlRXTbTE" alt="Fasilitas Daur Ulang Modern GreenLoop" class="w-full h-[460px] object-cover hover:scale-105 transition-transform duration-700 ease-out" />
+              <div class="absolute inset-0 bg-gradient-to-t from-forest-950/70 via-transparent to-transparent pointer-events-none"></div>
+              
+              <!-- Floating Card Pill -->
+              <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-white/95 backdrop-blur-md border border-white/40 shadow-lg flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-forest-100 flex items-center justify-center text-forest-800">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="text-sm font-bold text-gray-900">Sertifikasi Zero-Waste to Landfill</h4>
+                    <p class="text-xs text-gray-500">Standar ISO 14001 & Audit Jejak Karbon Real-Time</p>
+                  </div>
+                </div>
+                <span class="inline-flex text-xs font-bold text-forest-700 bg-forest-50 px-2.5 py-1 rounded-full border border-forest-200">Terverifikasi</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="py-20 lg:py-28 bg-white border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Supporting Photo -->
+          <div class="lg:col-span-5 order-2 lg:order-1">
+            <div class="relative">
+              <div class="absolute -top-4 -left-4 w-full h-full rounded-3xl bg-forest-100 -z-10 transform -rotate-1"></div>
+              <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-gray-100">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-0veJhEJGMMdox31oyTt5dooPRTC6ixF4JObuCskY2tsP3xichtlwRSnWgVVwfch1CYT6opORlrvSRJjVq8c5asegwd7n7IApvuH9Tw7H3MgibY5B2KPuWAkvO0m__l--tWxvPYG57W6gE9Ex1uQw1iGbARHc6h-rp_zARljXzr596uZRsgwfK6rKThcQtcjqHWQmNGmWDTaRswfIukts19B_pOXRndCmV3R-zIU" alt="Tim Ahli Keberlanjutan GreenLoop" class="w-full h-[460px] object-cover" />
+              </div>
+              <div class="absolute -bottom-6 -right-4 bg-forest-800 text-white p-5 rounded-2xl shadow-xl max-w-xs">
+                <div class="flex items-center gap-3 mb-1">
+                  <div class="w-3 h-3 rounded-full bg-emeraldAccent animate-ping"></div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-forest-200">Misi Utama</span>
+                </div>
+                <p class="text-sm font-medium leading-snug">Mewujudkan 100% ekonomi sirkular yang inklusif bagi seluruh lapisan masyarakat Indonesia.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Story & 3 Strengths -->
+          <div class="lg:col-span-7 order-1 lg:order-2 space-y-8">
+            <div>
+              <p class="text-xs font-bold text-forest-700 uppercase tracking-widest mb-2">Tentang GreenLoop</p>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-950 tracking-tight leading-tight">
+                Pelopor Pengelolaan Sampah Cerdas Berbasis Transparansi & Sirkularitas
+              </h2>
+              <p class="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
+                Didirikan sejak tahun 2018 di Jakarta, GreenLoop bertransformasi dari inisiatif daur ulang lokal menjadi mitra strategis nasional dalam pengelolaan limbah end-to-end. Kami menggabungkan infrastruktur fasilitas pemilahan mutakhir, kepatuhan regulasi lingkungan hidup yang ketat, serta pemberdayaan tenaga kerja lokal untuk menutup siklus konsumsi dan memulihkan ekosistem alam.
+              </p>
+            </div>
+
+            <!-- 3 Key Strengths with Icons -->
+            <div class="space-y-4 pt-2">
+              <!-- Strength 1 -->
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-surfaceAlt border border-gray-100 hover:border-forest-200 transition-colors">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-forest-100 text-forest-800 flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-bold text-forest-950">Pelacakan Digital Transparan (End-to-End)</h3>
+                  <p class="text-sm text-gray-600 mt-1">Setiap kilogram sampah dipindai secara digital melalui dashboard pelaporan ESG, memastikan data keterlacakan yang akurat untuk audit kepatuhan perusahaan.</p>
+                </div>
+              </div>
+
+              <!-- Strength 2 -->
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-surfaceAlt border border-gray-100 hover:border-forest-200 transition-colors">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-forest-100 text-forest-800 flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-bold text-forest-950">Teknologi Pemilahan Otomatis Berkapasitas Tinggi</h3>
+                  <p class="text-sm text-gray-600 mt-1">Fasilitas ramah lingkungan terintegrasi dengan pemisah optik dan densitas tinggi yang sanggup memproses hingga 150 ton material daur ulang per hari tanpa residu ke TPA.</p>
+                </div>
+              </div>
+
+              <!-- Strength 3 -->
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-surfaceAlt border border-gray-100 hover:border-forest-200 transition-colors">
+                <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-forest-100 text-forest-800 flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base font-bold text-forest-950">Pemberdayaan Bank Sampah & Tenaga Kerja Lokal</h3>
+                  <p class="text-sm text-gray-600 mt-1">Kami membina lebih dari 80 jaringan bank sampah dan komunitas pekerja pemilah lokal dengan jaminan kerja layak, asuransi kesehatan, serta pembagian keuntungan yang adil.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICES SECTION -->
+    <section id="services" class="py-20 lg:py-28 bg-surfaceAlt border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <p class="text-xs font-bold text-forest-700 uppercase tracking-widest mb-2">Layanan Komprehensif</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-950 tracking-tight">
+            Solusi Pengelolaan Limbah Terpadu untuk Masa Depan Bersih
+          </h2>
+          <p class="mt-4 text-base text-gray-600">
+            Pilihan layanan tersertifikasi yang dirancang khusus untuk memenuhi standar keberlanjutan bisnis dan pelestarian lingkungan Anda.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Card 1 -->
+          <div class="bg-white rounded-2xl p-8 border border-gray-200/70 shadow-sm hover:shadow-xl hover:border-forest-300 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-forest-800 group-hover:text-white transition-all duration-300">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-forest-950 group-hover:text-forest-800 transition-colors">Manajemen Sampah Korporasi & Komersial</h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Penjemputan terjadwal, pemilahan di lokasi (on-site sorting), dan pengolahan limbah perkantoran, mal, serta perhotelan dengan audit keberlanjutan berkala.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center text-xs font-bold text-forest-700">
+              <span>Program Zero-Waste Office</span>
+              <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white rounded-2xl p-8 border border-gray-200/70 shadow-sm hover:shadow-xl hover:border-forest-300 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-forest-800 group-hover:text-white transition-all duration-300">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-forest-950 group-hover:text-forest-800 transition-colors">Daur Ulang Sampah Elektronik (E-Waste)</h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Penanganan profesional perangkat elektronik usang, kabel, baterai, dan server dengan pemusnahan data bersertifikasi (data destruction) dan pemulihan logam berharga.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center text-xs font-bold text-forest-700">
+              <span>Sertifikasi Pemusnahan Aman</span>
+              <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white rounded-2xl p-8 border border-gray-200/70 shadow-sm hover:shadow-xl hover:border-forest-300 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-forest-800 group-hover:text-white transition-all duration-300">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-forest-950 group-hover:text-forest-800 transition-colors">Pengomposan Limbah Organik Skala Industri</h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Konversi limbah makanan restoran dan perkebunan menjadi pupuk kompos bio-organik berkualitas tinggi melalui metode biokonversi Black Soldier Fly (BSF).
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center text-xs font-bold text-forest-700">
+              <span>Pupuk Organik Bersertifikat</span>
+              <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-white rounded-2xl p-8 border border-gray-200/70 shadow-sm hover:shadow-xl hover:border-forest-300 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-forest-800 group-hover:text-white transition-all duration-300">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-forest-950 group-hover:text-forest-800 transition-colors">Upcycling & Pengolahan Plastik Sirkular</h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Pencacahan dan pembuatan pellet resin daur ulang (rPET, HDPE, PP) berkualitas industri murni yang siap diserap kembali oleh pabrik manufaktur kemasan.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center text-xs font-bold text-forest-700">
+              <span>Standard Mutu Food-Grade</span>
+              <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="bg-white rounded-2xl p-8 border border-gray-200/70 shadow-sm hover:shadow-xl hover:border-forest-300 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-forest-800 group-hover:text-white transition-all duration-300">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-forest-950 group-hover:text-forest-800 transition-colors">Konsultasi Keberlanjutan & Audit ESG</h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Pendampingan pemenuhan target Net Zero Emission, pembuatan dokumen Sustainability Report (GRI Standards), dan sertifikasi efisiensi material.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center text-xs font-bold text-forest-700">
+              <span>Audit Kepatuhan PROPER</span>
+              <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="bg-white rounded-2xl p-8 border border-gray-200/70 shadow-sm hover:shadow-xl hover:border-forest-300 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-forest-800 group-hover:text-white transition-all duration-300">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-forest-950 group-hover:text-forest-800 transition-colors">Edukasi & Waste-Station Komunitas</h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Penyediaan drop-point cerdas untuk perumahan dan kampus, diiringi lokakarya interaktif dan aktivasi insentif poin bagi warga yang aktif mendaur ulang.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center text-xs font-bold text-forest-700">
+              <span>Program CSR & Komunitas</span>
+              <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NEWS / POSTS SECTION -->
+    <section id="news" class="py-20 lg:py-28 bg-white border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+          <div>
+            <p class="text-xs font-bold text-forest-700 uppercase tracking-widest mb-2">Kabar & Artikel Terkini</p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-950 tracking-tight">
+              Wawasan Keberlanjutan & Aksi Nyata
+            </h2>
+            <p class="mt-2 text-base text-gray-600">
+              Ikuti perkembangan regulasi hijau, inovasi teknologi daur ulang, dan agenda lingkungan hidup terbaru di Indonesia.
+            </p>
+          </div>
+          <!-- View all news button desktop -->
+          <a href="#news" class="inline-flex items-center justify-center px-6 py-3 text-sm font-bold text-forest-800 bg-forest-50 hover:bg-forest-100 border border-forest-200 rounded-xl transition-colors whitespace-nowrap">
+            Lihat Semua Berita
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Article 1 -->
+          <article class="bg-surfaceAlt rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+            <div class="relative h-52 overflow-hidden bg-gray-100">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDvbrwmOGUd3zFjeTn8vL-n3n9P1yQ04SSnwKr8VTImK44J1FDJPruTUCZI0mveNRg9KIHjsCkSzeWGxI_cH4KfRUc2UzziSjXUtVKtbNZrnijsJLql58RPTkGtUWfjuUDy3w95P_EPlNmAsp7sj1MQROFizMPIxQBf9DDx0RUseO3LE7GasmjZJWeib021z603XOOTTkc9J2w8lrg4crWIj8qX70XxTo7Z-dqnzg" alt="Inisiatif Daur Ulang E-Waste Jakarta" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-4 left-4 bg-forest-900/80 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full">Komunitas</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <time class="text-xs font-semibold text-gray-500">14 Mei 2024</time>
+                <h3 class="text-lg font-bold text-forest-950 mt-2 group-hover:text-forest-700 transition-colors line-clamp-2">
+                  GreenLoop Kumpulkan 25 Ton Sampah Elektronik dalam Pekan Peduli Bumi Jakarta
+                </h3>
+                <p class="mt-3 text-sm text-gray-600 line-clamp-3 leading-relaxed">
+                  Kolaborasi bersama dinas lingkungan hidup provinsi berhasil mengamankan puluhan ton perangkat elektronik beracun agar tidak mencemari saluran air kota.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-200/60">
+                <a href="#news" class="inline-flex items-center text-sm font-bold text-forest-800 hover:text-emeraldAccent transition-colors">
+                  Baca Selengkapnya
+                  <svg class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="bg-surfaceAlt rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+            <div class="relative h-52 overflow-hidden bg-gray-100">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDofC9EmqwOsTWbgGm78pVphrXI60g6aLBb1ju8igHHgQExk9FV8gGtpyBuXfdlFqPN1qPvtiy5k35PbZaI3tOScgDq13CB2gNljGOw3O1vJgqpyN-0UlCuQiNqmGO0fkbksA7dJh9rYBHO3VLEWTKYp9MtsiVdeTLxgp1FwUCxTkf3lEo0xJco8rvsADjlKujMrhA0rQ5VOKHOD3vujiNoSO3OvjaTvcUwlRXTbTE" alt="Implementasi Fasilitas Pemilahan Otomatis" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-4 left-4 bg-forest-900/80 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full">Teknologi</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <time class="text-xs font-semibold text-gray-500">28 April 2024</time>
+                <h3 class="text-lg font-bold text-forest-950 mt-2 group-hover:text-forest-700 transition-colors line-clamp-2">
+                  Implementasi Sensor Optik AI di Pusat Daur Ulang Dongkrak Efisiensi Pemilahan hingga 98%
+                </h3>
+                <p class="mt-3 text-sm text-gray-600 line-clamp-3 leading-relaxed">
+                  Teknologi visi komputer generasi terbaru mempermudah identifikasi polimer plastik secara instan, meningkatkan kemurnian bahan baku siap olah.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-200/60">
+                <a href="#news" class="inline-flex items-center text-sm font-bold text-forest-800 hover:text-emeraldAccent transition-colors">
+                  Baca Selengkapnya
+                  <svg class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="bg-surfaceAlt rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+            <div class="relative h-52 overflow-hidden bg-gray-100">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-0veJhEJGMMdox31oyTt5dooPRTC6ixF4JObuCskY2tsP3xichtlwRSnWgVVwfch1CYT6opORlrvSRJjVq8c5asegwd7n7IApvuH9Tw7H3MgibY5B2KPuWAkvO0m__l--tWxvPYG57W6gE9Ex1uQw1iGbARHc6h-rp_zARljXzr596uZRsgwfK6rKThcQtcjqHWQmNGmWDTaRswfIukts19B_pOXRndCmV3R-zIU" alt="Panduan Regulasi ESG dan Beban Produsen Diperluas (EPR)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <span class="absolute top-4 left-4 bg-forest-900/80 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full">Regulasi</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <time class="text-xs font-semibold text-gray-500">10 April 2024</time>
+                <h3 class="text-lg font-bold text-forest-950 mt-2 group-hover:text-forest-700 transition-colors line-clamp-2">
+                  Menavigasi Aturan Extended Producer Responsibility (EPR): Panduan Komprehensif Bagi Manufaktur
+                </h3>
+                <p class="mt-3 text-sm text-gray-600 line-clamp-3 leading-relaxed">
+                  Bagaimana produsen consumer goods di Indonesia dapat memenuhi kewajiban daur ulang kemasan pasca-konsumsi tanpa membebani biaya logistik berlebih.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-200/60">
+                <a href="#news" class="inline-flex items-center text-sm font-bold text-forest-800 hover:text-emeraldAccent transition-colors">
+                  Baca Selengkapnya
+                  <svg class="w-4 h-4 ml-1.5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="py-20 lg:py-28 bg-surfaceAlt border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <div class="max-w-3xl mb-14">
+          <p class="text-xs font-bold text-forest-700 uppercase tracking-widest mb-2">Hubungi Kami</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-950 tracking-tight">
+            Mari Bersinergi Mewujudkan Operasional Bebas Sampah
+          </h2>
+          <p class="mt-3 text-base text-gray-600">
+            Tim konsultan lingkungan dan logistik GreenLoop siap membantu audit limbah perusahaan Anda dalam waktu 24 jam kerja.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+          
+          <!-- Contact Details & Form (Left Column) -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 border border-gray-200/80 shadow-md flex flex-col justify-between">
+            <div>
+              <!-- Direct Contact Information Bar -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-8 mb-8 border-b border-gray-100">
+                
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-800 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400">Kantor Pusat</h4>
+                    <p class="text-sm font-semibold text-gray-800 mt-0.5">GreenLoop Tower Lt. 12<br>Jl. TB Simatupang No. 88, Cilandak, Jakarta Selatan 12430</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-800 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400">Telepon & WhatsApp</h4>
+                    <p class="text-sm font-semibold text-gray-800 mt-0.5">+62 21 7890 1234<br><span class="text-emeraldAccent font-bold">WA: +62 811 9876 5432</span></p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-800 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400">Email Resmi</h4>
+                    <p class="text-sm font-semibold text-gray-800 mt-0.5">kemitraan@greenloop.co.id<br>support@greenloop.co.id</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-800 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-gray-400">Jam Operasional</h4>
+                    <p class="text-sm font-semibold text-gray-800 mt-0.5">Senin - Jumat: 08.00 - 17.00 WIB<br>Sabtu (Pengumpulan): 08.00 - 13.00</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Contact Form -->
+              <h3 class="text-lg font-bold text-forest-950 mb-4">Kirim Pesan / Permintaan Kerjasama</h3>
+              <form onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda telah kami terima.');" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Nama Lengkap *</label>
+                    <input type="text" required placeholder="Budi Santoso" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800 focus:border-forest-800 transition-all">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Email Perusahaan *</label>
+                    <input type="email" required placeholder="budi@perusahaan.co.id" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800 focus:border-forest-800 transition-all">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Nomor Telepon / WA *</label>
+                    <input type="tel" required placeholder="08123456789" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800 focus:border-forest-800 transition-all">
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Jenis Layanan yang Dibutuhkan</label>
+                    <select class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800 focus:border-forest-800 transition-all bg-white">
+                      <option>Manajemen Sampah Perusahaan</option>
+                      <option>Daur Ulang E-Waste</option>
+                      <option>Pengolahan Sampah Organik</option>
+                      <option>Upcycling & Daur Ulang Plastik</option>
+                      <option>Audit ESG & Konsultasi Emisi</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold text-gray-700 mb-1">Pesan / Estimasi Volume Sampah</label>
+                  <textarea rows="3" placeholder="Tuliskan kebutuhan operasional Anda atau estimasi tonase per bulan..." class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800 focus:border-forest-800 transition-all"></textarea>
+                </div>
+
+                <button type="submit" class="w-full sm:w-auto px-8 py-3.5 text-sm font-bold text-white bg-forest-800 hover:bg-forest-700 active:bg-forest-900 rounded-xl shadow transition-all duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-forest-800">
+                  Kirim Pesan Sekarang
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Embedded Map Area (Right Column) -->
+          <div class="lg:col-span-5 bg-white rounded-3xl p-4 border border-gray-200/80 shadow-md flex flex-col">
+            <div class="relative flex-1 min-h-[380px] lg:min-h-full rounded-2xl overflow-hidden bg-slate-100 border border-gray-200 flex flex-col items-center justify-center p-6 text-center">
+              
+              <!-- Subtle Styled Map Graphic Placeholder -->
+              <svg class="absolute inset-0 w-full h-full opacity-35 object-cover" xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+                <rect width="600" height="600" fill="#E8ECE9"/>
+                <!-- River path -->
+                <path d="M-50 150 C 150 200, 300 120, 650 260" stroke="#B4D7BF" stroke-width="32" stroke-linecap="round"/>
+                <!-- Major roads -->
+                <path d="M120 -50 L 180 650" stroke="#FFFFFF" stroke-width="14"/>
+                <path d="M420 -50 L 380 650" stroke="#FFFFFF" stroke-width="12"/>
+                <path d="M-50 380 L 650 340" stroke="#FFFFFF" stroke-width="16"/>
+                <path d="M-50 220 L 650 180" stroke="#FFFFFF" stroke-width="10"/>
+                <path d="M180 340 L 450 120" stroke="#FED7AA" stroke-width="12"/>
+                <circle cx="300" cy="280" r="140" fill="#D6E4DB" opacity="0.6"/>
+              </svg>
+
+              <!-- Map Marker Center Piece -->
+              <div class="relative z-10 bg-white/95 backdrop-blur-md px-6 py-6 rounded-2xl shadow-xl border border-gray-100 max-w-sm">
+                <div class="w-12 h-12 rounded-full bg-forest-800 text-white flex items-center justify-center mx-auto mb-3 shadow-md ring-4 ring-forest-100">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <h4 class="text-base font-bold text-forest-950">GreenLoop Headquarters & Hub</h4>
+                <p class="text-xs text-gray-500 mt-1">Kawasan Pusat Bisnis Cilandak, TB Simatupang, Jakarta Selatan</p>
+                <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-600">
+                  <span class="inline-flex items-center text-emeraldAccent font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-emeraldAccent mr-1.5"></span>Buka Sekarang
+                  </span>
+                  <a href="https://maps.google.com" target="_blank" class="font-bold text-forest-800 hover:underline">Buka di Google Maps &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Map Controls simulation -->
+              <div class="absolute top-4 right-4 bg-white rounded-lg shadow-sm border border-gray-200 flex flex-col text-xs font-bold text-gray-600 overflow-hidden">
+                <button class="px-2.5 py-1.5 hover:bg-gray-50 border-b border-gray-100">+</button>
+                <button class="px-2.5 py-1.5 hover:bg-gray-50">-</button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-forest-950 text-gray-300 pt-16 pb-12 border-t border-forest-900">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-forest-800/80">
+        
+        <!-- Logo & Brand summary -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="bg-white/90 p-2.5 rounded-xl inline-block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrw3Gee_xGeUVxg3siq2Z5OTbOIDUxqri0AUFDTbZLaHxTuc_O69j8gcsQBhjRjz6hGxv0Dvnc8WuBbKc7dVBXKYXaGQ6wCdYFzw6heSDheAkIjllTvyeNtsZ_MQahNSqDr_X3bXz6xS4fPIs25YXckUte_CMP3zXsZUTJ8YN7NdKAj3skFl3Cdx3thKE7mmKHqdezKzF5Ju6Z3EHJQO1BscEugpl9e6Fk1ZKCnVzG" alt="GreenLoop" class="h-8 w-auto object-contain" />
+          </div>
+          <p class="text-sm text-gray-400 max-w-sm leading-relaxed">
+            Perusahaan solusi pengelolaan limbah terintegrasi dan daur ulang berkelanjutan terkemuka di Indonesia. Berkomitmen mewujudkan visi Indonesia Bersih Bebas Sampah 2030.
+          </p>
+          <div class="pt-2 flex items-center gap-3">
+            <!-- Social Icons -->
+            <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-forest-900 hover:bg-emeraldAccent text-white flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-forest-900 hover:bg-emeraldAccent text-white flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.13-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-forest-900 hover:bg-emeraldAccent text-white flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white">Navigasi Cepat</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#hero" class="hover:text-white transition-colors">Beranda Utama</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">Tentang Perusahaan</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Layanan & Solusi</a></li>
+            <li><a href="#news" class="hover:text-white transition-colors">Kabar & Artikel</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Hubungi Tim Ahli</a></li>
+          </ul>
+        </div>
+
+        <!-- Service Links -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white">Fokus Solusi</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#services" class="hover:text-white transition-colors">Waste Management B2B</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Daur Ulang E-Waste</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Biokonversi Organik</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Pellet Resin Plastik</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Audit & Sertifikasi ESG</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal & Certifications -->
+        <div class="space-y-3">
+          <h4 class="text-sm font-bold uppercase tracking-wider text-white">Kepatuhan & Legal</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#" class="hover:text-white transition-colors">Kebijakan Privasi</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Laporan Keberlanjutan 2023</a></li>
+            <li><a href="#" class="hover:text-white transition-colors">Standar K3 & Lingkungan</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+        <p>&copy; 2024 PT GreenLoop Solusi Sirkular Indonesia. Hak cipta dilindungi undang-undang.</p>
+        <p class="flex items-center gap-1">
+          Dikelola untuk Masa Depan Bersih Berkelanjutan 🌱
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
