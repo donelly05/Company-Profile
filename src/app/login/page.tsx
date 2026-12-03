@@ -91,12 +91,6 @@ function LoginForm() {
             </div>
           )}
 
-          <div className="mb-6 p-3.5 bg-forest-50 border border-forest-200 rounded-xl text-xs text-forest-800 leading-relaxed">
-            <span className="font-bold">Akun Default Administrator:</span>
-            <br />
-            Email: <code className="font-mono text-forest-950 font-semibold">admin@gmail.com</code> | Password: <code className="font-mono text-forest-950 font-semibold">123456</code>
-          </div>
-
           <form className="space-y-4" onSubmit={handleLogin}>
             <div>
               <label className="block text-xs font-semibold text-gray-700 mb-1">
@@ -106,7 +100,7 @@ function LoginForm() {
                 <input
                   type="email"
                   required
-                  placeholder="admin@gmail.com"
+                  placeholder="nama@email.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800 focus:border-forest-800 transition-all"
